@@ -1,0 +1,2 @@
+﻿result,target_temperature_C,target_force_N,force_limit_N,target_dwell_s,speed_mm_s,initial_temperature_C,max_dwell_temperature_error_C,max_dwell_force_error_N,peak_force_N,actual_dwell_s,dwell_error_s,heating_time_s,alignment_time_s,total_cycle_s,temperature_test,force_test,dwell_test,force_limit_test
+COMPLETE,300.0,20.0,30.0,3.0,2.0,25.0,0.0,0.0,20.0,3.0292144000413828,0.02921440004138276,10.095530699996743,0.17902819998562336,40.069255399983376,PASS,PASS,PASS,PASS

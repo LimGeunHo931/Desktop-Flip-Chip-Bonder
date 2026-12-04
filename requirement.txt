@@ -1,0 +1,5 @@
+coppeliasim-zmqremoteapi-client
+opencv-python
+numpy
+Pillow
+matplotlib
